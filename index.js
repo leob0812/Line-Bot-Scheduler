@@ -41,4 +41,4 @@ cron.schedule('0 9 * * *', () => {
     type: 'text',
     text: 'Good morning! ☀️'
   });
-});n
+});
